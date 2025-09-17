@@ -53,7 +53,7 @@ Then open http://localhost:3000 in your browser.
 
 
 ### ✅ Donate creator page
-<img width="1919" height="936" alt="Screenshot 2025-07-30 223210" src="https://github.com/user-attachments/assets/9f0cf727-2ef7-4510-b269-47ff7204967b" />
+
 
 <img width="1919" height="776" alt="Screenshot 2025-07-30 223215" src="https://github.com/user-attachments/assets/197aa9d3-2504-4ca3-a130-9f72b95e14ad" />
 <img width="781" height="572" alt="Screenshot 2025-07-30 224948" src="https://github.com/user-attachments/assets/ba6c760f-7525-483d-a8ff-b5293ec88857" />
