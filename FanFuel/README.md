@@ -1,6 +1,6 @@
-# 🚀 FanFund – Empower Creators Through Fan Support
+# 🚀 FanFuel – Empower Creators Through Fan Support
 
-**FanFund** is a modern web platform that enables creators to receive donations directly from their fans. Built using **Next.js**, **Tailwind CSS**, and **Razorpay**, the app provides a smooth, secure, and interactive donation experience — from login to checkout to success confirmation.
+**FanFuel** is a modern web platform that enables creators to receive donations directly from their fans. Built using **Next.js**, **Tailwind CSS**, and **Razorpay**, the app provides a smooth, secure, and interactive donation experience — from login to checkout to success confirmation.
 
 ---
 
@@ -30,8 +30,8 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Sambhav1401/FanFund.git
-cd FanFund
+git clone https://github.com/Sambhav1401/FanFuel.git
+cd FanFuel
 npm install
 npm run dev
 Then open http://localhost:3000 in your browser.
