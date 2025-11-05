@@ -30,7 +30,7 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Sambhav1401/FanFuel.git
+git clone https://github.com/Yashaaditya1/FanFuel.git
 cd FanFuel
 npm install
 npm run dev
